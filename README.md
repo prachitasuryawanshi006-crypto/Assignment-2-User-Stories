@@ -1,9 +1,22 @@
-# Assignment-2-User-Stories 
+# Agile Team Mini Project
 
-#Stakeholders
+## Project Description
 
--Student
+This project is developed as part of Agile practical assignment to understand team collaboration and version control.
 
--Librarian
+## Team Members
 
--Admin
+- Student A
+- Student B
+- Student C
+
+## Tools Used
+
+- GitHub
+- Agile Board
+- Markdown
+
+## Branching Strategy
+
+- main: Stable code
+- feature branches: Individual features
